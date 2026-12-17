@@ -67,7 +67,7 @@ export interface RolloutWaveInfo {
 
 /** The three levels: 12 units each, so a child climbs one unit at a time. */
 export const LEVELS: readonly CurriculumLevelInfo[] = [
-  { level: 'starter', code: 'L1', name: 'Starter', subtitle: 'Foundation & Early Literacy', targetAge: '5–6 yrs', units: 12, targetVocab: 169, targetSentences: 85, targetStories: 24, targetScenes: 144, targetPoems: 12, targetScience: 12, targetMath: 12 },
+  { level: 'starter', code: 'L1', name: 'Starter', subtitle: 'Foundation & Early Literacy', targetAge: '5–6 yrs', units: 12, targetVocab: 168, targetSentences: 84, targetStories: 24, targetScenes: 144, targetPoems: 12, targetScience: 12, targetMath: 12 },
   { level: 'explorer', code: 'L2', name: 'Explorer', subtitle: 'Developing Decoding & Sentences', targetAge: '6–7 yrs', units: 12, targetVocab: 169, targetSentences: 85, targetStories: 24, targetScenes: 144, targetPoems: 12, targetScience: 12, targetMath: 12 },
   { level: 'adventurer', code: 'L3', name: 'Adventure', subtitle: 'Confident & Fluent Readers', targetAge: '7–8 yrs', units: 12, targetVocab: 169, targetSentences: 85, targetStories: 24, targetScenes: 144, targetPoems: 12, targetScience: 12, targetMath: 12 },
 ];
@@ -75,8 +75,8 @@ export const LEVELS: readonly CurriculumLevelInfo[] = [
 /** The whole programme, added up. */
 export const PROGRAMME_TOTALS = {
   units: 36,
-  vocab: 507,
-  sentences: 255,
+  vocab: 506,
+  sentences: 254,
   stories: 72,
   scenes: 432,
   poems: 36,
@@ -95,7 +95,7 @@ export const UNITS: readonly CurriculumUnit[] = [
     grammarFocus: 'Listening & 2-3 word responses',
     scienceWorldLink: 'Sound & Listening: loud/soft/near/far',
     mathLink: 'Counting toy sounds/beats (1–5)',
-    vocabTarget: 12, sentencesTarget: 6,
+    vocabTarget: 11, sentencesTarget: 5,
   },
   {
     unitId: 'L1-U02', level: 'starter', order: 2, title: 'My Home', wave: 'Pilot Package',
@@ -394,7 +394,7 @@ export const WAVES: readonly RolloutWaveInfo[] = [
   {
     wave: 'Wave 1',
     units: ['L1-U01', 'L1-U04', 'L1-U05', 'L2-U13', 'L2-U16', 'L2-U17', 'L3-U27', 'L3-U28', 'L3-U29'],
-    vocab: 128, sentences: 64, stories: 18, scenes: 108,
+    vocab: 127, sentences: 62, stories: 18, scenes: 108,
     status: 'Queued Next',
   },
   {

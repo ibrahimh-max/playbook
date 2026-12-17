@@ -54,13 +54,19 @@ describe('master curriculum registry (36 units)', () => {
     expect(pilot.map((u) => u.unitId)).toEqual([...PILOT_UNIT_IDS]);
     expect(pilot.map((u) => u.level)).toEqual(['starter', 'explorer', 'adventurer']);
 
-    expect(PROGRAMME_TOTALS).toEqual({ units: 36, vocab: 507, sentences: 255, stories: 72, scenes: 432, poems: 36, science: 36, math: 36 });
+    expect(PROGRAMME_TOTALS).toEqual({ units: 36, vocab: 506, sentences: 254, stories: 72, scenes: 432, poems: 36, science: 36, math: 36 });
     expect(LEVELS).toHaveLength(3);
     expect(LEVELS.map((l) => l.code)).toEqual(['L1', 'L2', 'L3']);
     for (const level of LEVELS) {
       expect(level.units).toBe(12);
-      expect(level.targetVocab).toBe(169);
       expect(level.targetScenes).toBe(144);
+      if (level.code === 'L1') {
+        expect(level.targetVocab).toBe(168);
+        expect(level.targetSentences).toBe(84);
+      } else {
+        expect(level.targetVocab).toBe(169);
+        expect(level.targetSentences).toBe(85);
+      }
     }
     expect(UNITS.reduce((sum, u) => sum + u.vocabTarget, 0)).toBe(PROGRAMME_TOTALS.vocab);
     expect(UNITS.reduce((sum, u) => sum + u.sentencesTarget, 0)).toBe(PROGRAMME_TOTALS.sentences);
